@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js"></script>
+</head>
+<body onload="addTabFocus()">
+  <header>
+    <h1>My Interactive Photo Gallery</h1>
+  </header>
+
+  <main>
+    <div id="image">
+      Hover over or tab to an image below to display here.
+    </div>
+
+    <div class="gallery">
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600"
+           alt="Misty pine forest and mountain valley reflected in a calm lake at sunrise"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+           alt="Gentle turquoise ocean waves washing onto a sandy beach under a pastel sky"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600"
+           alt="Green mountain ridges emerging above a sea of low morning fog"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+           alt="Sunlight streaming through tall green trees in a peaceful woodland"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600"
+           alt="Wooden rowboats docked on a clear blue alpine lake surrounded by cliffs"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=600"
+           alt="Rolling green hills illuminated by golden hour sunlight under soft clouds"
+           onmouseover="upDate(this)"
+           onmouseleave="unDo()"
+           onfocus="upDate(this)"
+           onblur="unDo()">
+    </div>
+  </main>
+</body>
+</html>
